@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Currículum web de Ligia García Vargas, estudiante de ASIR, desarrollado con HTML y CSS para GitHub Pages.">
+    <title>Contacto | CV Ligia García Vargas</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header class="cabecera">
+    <div class="contenedor cabecera-contenido">
+        <a href="index.html" class="marca">
+            <img src="imgs/logo.png" alt="Logo de Ligia García Vargas ASIR">
+        </a>
+         <div class="datos-contacto">
+            <p>Portafolio ligiagarcia</p>
+            <p>LinkedIn: linkedin.com/in/ligiagarcia</p>
+            <p>Comunidad de Madrid</p>
+            <p>La frase más peligrosa es: "Siempre lo hemos hecho así" — Grace Hopper</p>
+        </div>
+    </div>
+</header>
+
+
+<nav class="menu-principal">
+    <a href="index.html">Inicio</a>
+    <a href="tabla.html">Tabla</a>
+    <a href="galeria.html">Galería</a>
+    <a href="listas.html">Listas</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+
+<main class="contenedor">
+    <section class="tarjeta">
+        <h1>Contacto</h1>
+        <p>
+            Formulario de contacto creado con HTML. Para GitHub Pages, el formulario es visual y no envía datos
+            porque no hay servidor asociado.
+        </p>
+
+        <form class="formulario" action="#" method="post">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="nombre@correo.com" required>
+
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="6" placeholder="Escribe tu mensaje" required></textarea>
+
+            <button type="submit">Enviar mensaje</button>
+        </form>
+    </section>
+
+    <section class="tarjeta contacto-directo">
+        <h2>Datos de contacto</h2>
+        
+        <p><strong>LinkedIn:</strong> linkedin.com/in/ligiagarcia</p>
+        <p><strong>Ubicación:</strong> Comunidad de Madrid</p>
+    </section>
+</main>
+
+<footer class="pie">
+    <div class="contenedor">
+        <p>Currículum web realizado con HTML y CSS /p>
+        <p>Ligia García Vargas</p>
+    </div>
+</footer>
+
+</body>
+</html>
